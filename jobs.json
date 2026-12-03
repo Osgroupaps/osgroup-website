@@ -4,7 +4,7 @@
   "source": "udbud:gp0",
   "title": "Seniorprojekteringsleder – Føringsveje",
   "location": "Carsten Niebuhrs Gade 43, 1577 København V, Danmark",
-  "deadline": "",
+  "deadline": "3. december 2026",
   "intro": "Som seniorprojekteringsleder indgår du i et team på tre ressourcepersoner, der varetager projektering af føringsvejsløsninger i alle faser af jernbaneprojekter. Du leder projekteringen på flere samtidige projekter og bidrager til sidemandsoplæring af interne kolleger.",
   "sections": [
    {
@@ -75,7 +75,7 @@
   "source": "udbud:gp0",
   "title": "Projekteringsspecialist – Føringsveje",
   "location": "Carsten Niebuhrs Gade 43, 1577 København V, Danmark",
-  "deadline": "",
+  "deadline": "3. december 2026",
   "intro": "Som projekteringsspecialist indgår du i et team på tre ressourcepersoner, der projekterer føringsvejsløsninger i alle faser af jernbaneprojekter. Du varetager en senior rolle inden for design og projektering af nye og eksisterende føringsveje.",
   "sections": [
    {
@@ -143,7 +143,7 @@
   "source": "udbud:gp0",
   "title": "Projekterende teknisk tegner – Føringsveje",
   "location": "Carsten Niebuhrs Gade 43, 1577 København V, Danmark",
-  "deadline": "",
+  "deadline": "3. december 2026",
   "intro": "Som projekterende teknisk tegner indgår du i et team på tre ressourcepersoner, der projekterer føringsvejsløsninger i alle faser af jernbaneprojekter. Du varetager en junior rolle med fokus på CAD-projektering og 3D-modellering.",
   "sections": [
    {
@@ -195,125 +195,6 @@
      "Kan arbejde i MicroStation og/eller AutoCAD og udarbejde FOV- og FLP-tegninger.",
      "Erfaren i 3D-modellering og kollisionskontrol med LER-data.",
      "Kan samarbejde med seniorerne i teamet og indgå selvstændigt på andre opgaver."
-    ],
-    "paras": []
-   }
-  ],
-  "status": "aktiv"
- },
- {
-  "id": "projektleder-og-projekteringsleder-overkoersler-37-timer-uge-gp3-1",
-  "source": "udbud:gp3",
-  "title": "Projektleder og Projekteringsleder – Overkørsler (37 timer/uge)",
-  "location": "Lumbysvej 34, 7000 Fredericia",
-  "deadline": "",
-  "intro": "Du kommer til at lede overkørselsprojekter og fornyelsesprojekter i Spor og Broer, med styring af rådgiver og entreprenør. Rollen kombinerer projektledelse og projekteringsledelse med fagligt kendskab til jord og afvanding.",
-  "sections": [
-   {
-    "heading": "Opgaven",
-    "items": [
-     "Projektledelse af overkørselsprojekter inkl. styring af rådgiver og entreprenør.",
-     "Styring af alle interne processer i forbindelse med projektledelsen af overkørselsprojekterne.",
-     "Projektering af de forberedende arbejder i overkørselsprojekterne.",
-     "Projektledelse af fornyelsesprojekter i Spor og Broprojekter inkl. styring af interne ressourcer, rådgiver og entreprenører.",
-     "Samlet styring af økonomi, tid og kvalitet i projekterne.",
-     "Løbende rapportering til ledelsen.",
-     "Opgaverne er ikke udtømmende og kan også omfatte lignende og tilstødende opgaver."
-    ],
-    "paras": []
-   },
-   {
-    "heading": "Rammer",
-    "items": [
-     "Lumbysvej 34, 7000 Fredericia.",
-     "Opgaverne udføres fysisk fra denne adresse.",
-     "Arbejde fra andre lokationer kan forekomme i mindre omfang.",
-     "Fra 15.02.2027 til og med 15.12.2027.",
-     "Mulighed for forlængelse med op til 5 måneder.",
-     "37 timer ugentligt inden for normal arbejdstid (hverdage kl. 8–17), svarende til 7,4 timer pr. dag.",
-     "Arbejde uden for normal arbejdstid sker kun efter forudgående aftale."
-    ],
-    "paras": []
-   },
-   {
-    "heading": "Vi søger",
-    "items": [
-     "Minimum 4 års akkumuleret erfaring som projektleder eller fagprojektleder på baneprojekter.",
-     "Heraf minimum 1 års erfaring som projektleder på Sikrings overkørselsprojekter i BUES2000-teknologi.",
-     "Minimum 5 års erfaring som tilsynsførende for jord og afvanding på baneprojekter.",
-     "Med erfaring menes dokumenteret lønnet erhvervserfaring.",
-     "Arbejdssproget er dansk.",
-     "Inden den tildelte e-mailadresse tages i brug, skal e-læringskurserne \"God forvaltningsskik\", \"10 råd for god informationssikkerhed\" og \"Journalisering\" gennemføres og bestås."
-    ],
-    "paras": []
-   },
-   {
-    "heading": "Profil",
-    "items": [
-     "Erfaren projektleder eller fagprojektleder på baneprojekter med mindst 4 års erfaring.",
-     "Erfaring med Sikrings overkørselsprojekter i BUES2000-teknologi.",
-     "Mindst 5 års erfaring som tilsynsførende for jord og afvanding på baneprojekter.",
-     "Kan styre økonomi, tid og kvalitet samt rådgiver og entreprenør.",
-     "Arbejder fysisk fra Fredericia på fuld tid."
-    ],
-    "paras": []
-   }
-  ],
-  "status": "aktiv"
- },
- {
-  "id": "projektleder-og-projekteringsleder-overkoersler-20-timer-uge-gp3-2",
-  "source": "udbud:gp3",
-  "title": "Projektleder og Projekteringsleder – Overkørsler (20 timer/uge)",
-  "location": "Carsten Niebuhrs Gade 43, 1577 København V, eller Lumbysvej 34, 700…",
-  "deadline": "",
-  "intro": "Du kommer til at lede overkørselsprojekter på deltid, med styring af rådgiver og entreprenør. Rollen kombinerer projektledelse og projekteringsledelse og kræver solid erfaring med overkørsler og myndighedsbehandling.",
-  "sections": [
-   {
-    "heading": "Opgaven",
-    "items": [
-     "Projektledelse af overkørselsprojekter inkl. styring af rådgiver og entreprenør.",
-     "Styring af alle interne processer i forbindelse med projektledelsen af overkørselsprojekterne.",
-     "Samlet styring af økonomi, tid og kvalitet i projekterne.",
-     "Løbende rapportering til ledelsen.",
-     "Projekteringsledelse i overkørselsprojekter.",
-     "Opgaverne er ikke udtømmende og kan også omfatte lignende og tilstødende opgaver."
-    ],
-    "paras": []
-   },
-   {
-    "heading": "Rammer",
-    "items": [
-     "Carsten Niebuhrs Gade 43, 1577 København V, eller Lumbysvej 34, 7000 Fredericia.",
-     "Opgaverne udføres fysisk fra en af disse adresser.",
-     "Arbejde fra andre lokationer kan forekomme i mindre omfang.",
-     "Fra 15.11.2026 eller snarest derefter til og med 15.09.2027.",
-     "Mulighed for forlængelse med op til 5 måneder.",
-     "20 timer ugentligt inden for normal arbejdstid (hverdage kl. 8–17), svarende til 4 timer pr. dag.",
-     "Arbejde uden for normal arbejdstid sker kun efter forudgående aftale."
-    ],
-    "paras": []
-   },
-   {
-    "heading": "Vi søger",
-    "items": [
-     "Minimum 10 års akkumuleret erfaring som projektleder eller fagprojektleder på baneprojekter.",
-     "Heraf minimum 5 års erfaring som projektleder på overkørselsprojekter.",
-     "Minimum 1 års erfaring med udarbejdelse af risikovurderinger og myndighedsbehandling jf. bekendtgørelse 115 (Overkørselsbekendtgørelse pr. 31.01.2014).",
-     "Med erfaring menes dokumenteret lønnet erhvervserfaring.",
-     "Arbejdssproget er dansk.",
-     "Inden den tildelte e-mailadresse tages i brug, skal e-læringskurserne \"God forvaltningsskik\", \"10 råd for god informationssikkerhed\" og \"Journalisering\" gennemføres og bestås."
-    ],
-    "paras": []
-   },
-   {
-    "heading": "Profil",
-    "items": [
-     "Senior projektleder eller fagprojektleder med mindst 10 års erfaring fra baneprojekter.",
-     "Mindst 5 års erfaring som projektleder på overkørselsprojekter.",
-     "Erfaring med risikovurderinger og myndighedsbehandling efter overkørselsbekendtgørelsen.",
-     "Kan styre økonomi, tid og kvalitet samt rådgiver og entreprenør.",
-     "Kan arbejde på deltid (20 timer ugentligt) med opstart omkring 15.11.2026."
     ],
     "paras": []
    }
