@@ -154,47 +154,6 @@
   "status": "lukket"
  },
  {
-  "id": "project-director-datacenter-i-finland",
-  "title": "Project Director – Datacenter i Finland",
-  "location": "Sydøstfinland",
-  "deadline": "",
-  "intro": "Tag det samlede ansvar for et stort datacenterbyggeri i Sydøstfinland. Som Project Director leder du hele byggepladsen og byggeorganisationen med ansvar for tidsplan, kommercielle resultater, arbejdsmiljø, sikkerhed, kvalitet og endelig aflevering.",
-  "sections": [
-   {
-    "heading": "Opgave og rammer",
-    "items": [
-     "Arbejdsform: Fysisk tilstedeværelse på byggepladsen fem dage om ugen.",
-     "Daglig ledelse af hele byggepladsen og opfølgning på, at byggeaktiviteterne følger den aftalte tidsplan.",
-     "Ledelse og koordinering af byggeledelsesteams, entreprenører og underentreprenører.",
-     "Daglige fremdriftsmøder og koordinering af aktiviteter på tværs af alle fagdiscipliner.",
-     "Opfølgning på produktivitet, ressourcer, arbejdsrækkefølge og milepæle.",
-     "Overordnet styring af anlægs-, konstruktions- og arkitektarbejder samt mekaniske, elektriske og VVS-tekniske installationer (MEP).",
-     "Sikring af høje sikkerhedsstandarder og overholdelse af gældende krav på hele byggepladsen.",
-     "Løsning af byggeproblemer, forsinkelser og tidsplansrisici.",
-     "Kvalitetskontrol og inspektioner, så arbejdet lever op til projektspecifikationerne.",
-     "Direkte rapportering om fremdrift, centrale risici og resultater til kunden og de øverste interessenter."
-    ],
-    "paras": []
-   },
-   {
-    "heading": "Vi søger",
-    "items": [
-     "Dokumenteret erfaring med succesfuld gennemførelse af store byggeprojekter.",
-     "Erfaring og ledelsesevne til at tage det fulde ansvar for en hel byggeplads."
-    ],
-    "paras": []
-   },
-   {
-    "heading": "Det er en fordel, hvis du har erfaring med",
-    "items": [
-     "Erfaring med datacentre eller andre driftskritiske byggerier (mission-critical)."
-    ],
-    "paras": []
-   }
-  ],
-  "status": "aktiv"
- },
- {
   "id": "milj-konsulent-naturbeskyttelse",
   "title": "Miljøkonsulent – Naturbeskyttelse",
   "location": "Kongens Kvarter · Energinet",
