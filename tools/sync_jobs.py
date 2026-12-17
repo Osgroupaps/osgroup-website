@@ -13,6 +13,9 @@ try:
 except Exception as e:
     # Ved fejl ændres intet, så hjemmesiden aldrig tømmes ved en midlertidig fejl
     print('Kunne ikke hente opslag fra udbudsplatformen:', e); sys.exit(0)
+# Rettelse: KFIX er Kong Frederik IX’s Bro (udbudsplatformens tekst har skrevet Kong Christian den X’s Bro)
+_fix = lambda t: t.replace("Kong Christian den X's Bro", "Kong Frederik IX's Bro").replace("Kong Christian den X’s Bro", "Kong Frederik IX’s Bro")
+remote = json.loads(_fix(json.dumps(remote, ensure_ascii=False)))
 jobs = json.load(open('jobs.json'))
 manual = [j for j in jobs if not str(j.get('source', '')).startswith('udbud:')]
 ids = {j['id'] for j in manual}
